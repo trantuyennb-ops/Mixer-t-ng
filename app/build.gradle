@@ -1,0 +1,28 @@
+plugins {
+    id 'com.android.application'
+}
+
+android {
+    namespace 'com.tuyen.automixer'
+    compileSdk 34
+
+    defaultConfig {
+        applicationId 'com.tuyen.automixer'
+        minSdk 26          // Android 8 trở lên (đầu Android ô tô thường Android 9–12)
+        targetSdk 34
+        versionCode 1
+        versionName '1.0'
+    }
+
+    buildTypes {
+        release {
+            minifyEnabled false
+            signingConfig signingConfigs.debug   // cài thẳng từ USB được
+        }
+    }
+
+    compileOptions {
+        sourceCompatibility JavaVersion.VERSION_17
+        targetCompatibility JavaVersion.VERSION_17
+    }
+}
