@@ -11,7 +11,9 @@ public class BootReceiver extends BroadcastReceiver {
         Settings.load(ctx);
         if (!Settings.startOnBoot) return;
         try {
-            ctx.startForegroundService(new Intent(ctx, MixerService.class));
+            Intent svc = new Intent(ctx, MixerService.class);
+            if (android.os.Build.VERSION.SDK_INT >= 26) ctx.startForegroundService(svc);
+            else ctx.startService(svc);
         } catch (Throwable ignored) {
         }
     }

@@ -42,7 +42,9 @@ public class MainActivity extends Activity {
         dp = getResources().getDisplayMetrics().density;
         setContentView(buildUi());
         syncFromSettings();
-        startForegroundService(new Intent(this, MixerService.class));
+        Intent svc = new Intent(this, MixerService.class);
+        if (Build.VERSION.SDK_INT >= 26) startForegroundService(svc);
+        else startService(svc);
         askPermissions();
     }
 

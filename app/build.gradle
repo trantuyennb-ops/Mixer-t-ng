@@ -8,7 +8,7 @@ android {
 
     defaultConfig {
         applicationId 'com.tuyen.automixer'
-        minSdk 26          // Android 8 trở lên (đầu Android ô tô thường Android 9–12)
+        minSdk 23          // Android 6 trở lên (đầu Android ô tô đời cũ)
         targetSdk 34
         versionCode 1
         versionName '1.0'

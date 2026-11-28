@@ -2,7 +2,7 @@
 
 - **Tự động**: đo phổ nhạc 10 lần/giây, tự cân Bass / độ đục / Lời / Treble và âm lượng giữa các bài.
 - **4 nút gạt chỉnh tinh**: Bass, Treble, Lời (±6 dB), Âm lượng (0–100%).
-- Limiter chống rè loa, tự chạy khi bật xe, Android 8 trở lên.
+- Limiter chống rè loa, tự chạy khi bật xe, Android 6 trở lên.
 
 ## Build APK
 Vào tab **Actions → Build APK → Run workflow**. APK nằm ở mục **Releases** (chỉ giữ 3 bản mới nhất).

@@ -111,7 +111,10 @@ public class MixerService extends Service {
         }
         Intent open = new Intent(this, MainActivity.class);
         PendingIntent pi = PendingIntent.getActivity(this, 0, open, PendingIntent.FLAG_IMMUTABLE);
-        Notification n = new Notification.Builder(this, CH)
+        Notification.Builder nb = Build.VERSION.SDK_INT >= 26
+                ? new Notification.Builder(this, CH)
+                : new Notification.Builder(this);
+        Notification n = nb
                 .setSmallIcon(R.drawable.ic_stat)
                 .setContentTitle("Auto Mixer đang chạy")
                 .setContentText("Tự chỉnh Bass · Treble · Lời · Âm lượng")
